@@ -1,0 +1,17 @@
+[Ll]ibrary/*
+[Tt]emp/*
+[Oo]bj/
+[Ll]ogs/
+*.csproj
+*.sln*
+*.userprefs*
+*.ini
+*.ini.*
+*.unityproj
+[Ll]ibrary
+.vs
+.vsconfig
+Skate_of_Emergency_WwiseProject/.cache/
+Skate_of_Emergency_WwiseProject/*.prof
+Skate_of_Emergency_WwiseProject/*.validationcache
+Skate_of_Emergency_WwiseProject/*.wsettings
